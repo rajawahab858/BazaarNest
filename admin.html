@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BazaarNest - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="admin-header">
+    <a href="index.html" class="logo">Bazaar<span>Nest</span></a>
+    <a href="index.html" class="website-link">
+        <i class="fa-solid fa-globe"></i> View Website
+    </a>
+</header>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h3>ADMIN PANEL</h3>
+
+        <a href="#dashboard" class="active">
+            <i class="fa-solid fa-chart-line"></i> Dashboard
+        </a>
+
+        <a href="#advertisements">
+            <i class="fa-solid fa-rectangle-ad"></i> Advertisements
+        </a>
+
+        <a href="#advertisements">
+            <i class="fa-solid fa-image"></i> Manage Banners
+        </a>
+
+        <a href="index.html">
+            <i class="fa-solid fa-store"></i> Visit Store
+        </a>
+    </aside>
+
+    <main class="admin-content" id="dashboard">
+
+        <div class="welcome">
+            <div>
+                <p>STORE MANAGEMENT</p>
+                <h1>Admin Dashboard</h1>
+                <span>Manage your BazaarNest homepage advertisements.</span>
+            </div>
+
+            <button id="addAdBtn">
+                <i class="fa-solid fa-plus"></i> Add Advertisement
+            </button>
+        </div>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <i class="fa-solid fa-rectangle-ad"></i>
+                <p>Total Advertisements</p>
+                <h2 id="totalAds">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-circle-check"></i>
+                <p>Active Advertisements</p>
+                <h2 id="activeAds">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-eye"></i>
+                <p>Ad Placements</p>
+                <h2>4</h2>
+            </div>
+
+        </section>
+
+        <section class="advertisement-section" id="advertisements">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Advertisements</h2>
+                    <p>Manage your homepage promotional banners.</p>
+                </div>
+            </div>
+
+            <div id="adsList"></div>
+
+        </section>
+
+        <section class="editor-section" id="editorSection" hidden>
+
+            <div class="section-heading">
+                <h2 id="formHeading">Add Advertisement</h2>
+                <button id="closeEditor" class="close-btn">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form id="adForm">
+
+                <input type="hidden" id="adId">
+
+                <label>Advertisement Title</label>
+                <input type="text" id="adTitle" required
+                    placeholder="Enter advertisement title">
+
+                <label>Advertisement Description</label>
+                <textarea id="adDescription"
+                    placeholder="Enter advertisement description"></textarea>
+
+                <label>Banner Image URL</label>
+                <input type="url" id="adImage" required
+                    placeholder="https://example.com/banner.jpg">
+
+                <label>Advertisement Placement</label>
+                <select id="adPlacement">
+                    <option value="hero">Main Hero Banner</option>
+                    <option value="middle">Middle Banner</option>
+                    <option value="small1">Small Advertisement 1</option>
+                    <option value="small2">Small Advertisement 2</option>
+                </select>
+
+                <label>Button Text</label>
+                <input type="text" id="adButton"
+                    placeholder="Shop Now">
+
+                <label>Destination Link</label>
+                <input type="text" id="adLink"
+                    placeholder="#products">
+
+                <label class="active-label">
+                    <input type="checkbox" id="adActive" checked>
+                    Advertisement Active
+                </label>
+
+                <div class="preview-area">
+                    <h3>Banner Preview</h3>
+                    <div id="adPreview">
+                        Your banner preview will appear here.
+                    </div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="button" id="cancelBtn" class="cancel-btn">
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="save-btn">
+                        Save Advertisement
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+</div>
+
+<script src="js/ads.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
