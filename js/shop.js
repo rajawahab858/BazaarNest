@@ -137,7 +137,7 @@ function updateLoginButton() {
 
 /* Info pages */
 const INFO = {
-    about: "<h2>About BazaarNest</h2><p>A demo online store for mobiles and accessories, built as a frontend project. Products and prices are samples.</p>",
+    about: "<h2>About PriceOyy</h2><p>A demo online store for mobiles and accessories, built as a frontend project. Products and prices are samples.</p>",
     faq: `<h2>FAQs</h2>
         <details><summary>How do I pay?</summary><p>Cash on delivery.</p></details>
         <details><summary>How do I track an order?</summary><p>Use Track Orders with your order number and mobile number.</p></details>
