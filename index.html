@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BazaarNest - Online Shopping in Pakistan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="icon" href="images/bank.svg">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="index.html" class="logo">Bazaar<span>Nest</span></a>
+
+      <form class="search-box" id="searchForm">
+        <input type="search" id="searchInput" placeholder="Search for products...">
+        <button type="submit" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <button id="loginBtn"><i class="fa-regular fa-user"></i> Login</button>
+        <button id="trackBtn"><i class="fa-solid fa-truck"></i> Track Orders</button>
+        <button id="favouriteBtn">
+          <i class="fa-regular fa-heart"></i>
+          Favourite <span id="favouriteCount">0</span>
+        </button>
+        <button id="cartBtn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Cart <span id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="category-nav">
+    <div class="nav-container">
+      <button class="category-btn active" data-category="All">All Products</button>
+      <button class="category-btn" data-category="Mobiles">Mobiles</button>
+      <button class="category-btn" data-category="Wireless Earbuds">Wireless Earbuds</button>
+      <button class="category-btn" data-category="Smart Watches">Smart Watches</button>
+      <button class="category-btn" data-category="Trimmers">Trimmers</button>
+      <button class="category-btn" data-category="Power Banks">Power Banks</button>
+      <button class="category-btn" data-category="Chargers">Chargers</button>
+      <button class="category-btn" data-category="Bluetooth Speakers">Bluetooth Speakers</button>
+      <button class="category-btn" data-category="Laptops">Laptops</button>
+      <button class="category-btn" data-category="Accessories">Accessories</button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Main Advertisement -->
+    <section id="heroAd" class="hero-ad"></section>
+
+    <!-- Benefits -->
+    <section class="benefits-section">
+      <div class="benefit">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+          <h4>Fast Delivery</h4>
+          <p>Quick & reliable delivery</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div>
+          <h4>Trusted Shopping</h4>
+          <p>Shop with confidence</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <i class="fa-solid fa-tags"></i>
+        <div>
+          <h4>Best Deals</h4>
+          <p>Great prices every day</p>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>Customer Support</h4>
+          <p>Here to help you</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <span class="section-tag">OUR COLLECTION</span>
+          <h2>Explore Products</h2>
+          <p>Discover products you'll love.</p>
+        </div>
+
+        <div class="filters">
+          <select id="brandSelect" aria-label="Brand"></select>
+          <select id="sortSelect" aria-label="Sort">
+            <option value="default">Sort By: Default</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="productGrid" class="product-grid"></div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <i class="fa-solid fa-box-open"></i>
+        <h3>No products found</h3>
+        <p>Try searching for something else.</p>
+      </div>
+    </section>
+
+    <!-- Middle Advertisement -->
+    <section id="middleAd" class="middle-ad"></section>
+
+    <!-- Categories -->
+    <section class="categories-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-tag">SHOP BY CATEGORY</span>
+          <h2>Popular Categories</h2>
+          <p>Find what you need.</p>
+        </div>
+      </div>
+
+      <div class="category-tiles">
+
+        <button class="category-tile" data-category="Mobiles">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          <span>Mobiles</span>
+        </button>
+
+        <button class="category-tile" data-category="Laptops">
+          <i class="fa-solid fa-laptop"></i>
+          <span>Laptops</span>
+        </button>
+
+        <button class="category-tile" data-category="Wireless Earbuds">
+          <i class="fa-solid fa-headphones"></i>
+          <span>Audio</span>
+        </button>
+
+        <button class="category-tile" data-category="Smart Watches">
+          <i class="fa-solid fa-clock"></i>
+          <span>Smart Watches</span>
+        </button>
+
+        <button class="category-tile" data-category="Power Banks">
+          <i class="fa-solid fa-battery-full"></i>
+          <span>Power Banks</span>
+        </button>
+
+        <button class="category-tile" data-category="Bluetooth Speakers">
+          <i class="fa-solid fa-volume-high"></i>
+          <span>Speakers</span>
+        </button>
+
+        <!-- New Accessories Category -->
+        <button class="category-tile" data-category="Accessories">
+          <i class="fa-solid fa-computer-mouse"></i>
+          <span>Accessories</span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Small Advertisements -->
+    <section id="smallAds" class="small-ads"></section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div>
+        <a href="index.html" class="logo">Bazaar<span>Nest</span></a>
+        <p>Your destination for smart online shopping.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="#products">Products</a>
+        <a href="#" data-info="about">About Us</a>
+        <a href="#" data-info="faq">FAQs</a>
+        <a href="admin.html">Admin Dashboard</a>
+      </div>
+
+      <div>
+        <h4>Customer Support</h4>
+        <p>Shopping made simple.</p>
+        <p>Pakistan</p>
+        <a href="#" data-info="contact">Contact Us</a>
+        <a href="#" data-info="delivery">Delivery and Returns</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 BazaarNest. Demo store with sample products.
+    </div>
+  </footer>
+
+  <!-- Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="drawer" id="drawer">
+    <div class="drawer-header">
+      <h3 id="drawerTitle">Your Cart</h3>
+      <button id="closeDrawer" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div id="drawerContent" class="drawer-content"></div>
+    <div id="drawerFooter" class="drawer-footer"></div>
+  </aside>
+
+  <dialog id="modal" class="modal">
+    <button type="button" class="modal-close" aria-label="Close">&times;</button>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/shop.js"></script>
+
+</body>
+</html>

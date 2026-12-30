@@ -1,0 +1,270 @@
+
+/* ==========================================
+   BAZAARNEST - RESPONSIVE CSS
+   Mobile, Tablet and Desktop
+========================================== */
+
+/* Tablets and small laptops */
+@media (max-width: 1100px) {
+    .header-container {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .search-box {
+        max-width: 420px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .header-actions button {
+        font-size: 13px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .benefits-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .category-tiles {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Tablets */
+@media (max-width: 800px) {
+    .header-container {
+        flex-wrap: wrap;
+        padding: 14px 16px;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    .header-actions {
+        order: 2;
+        margin-left: auto;
+    }
+
+    .search-box {
+        order: 3;
+        flex: 1 1 100%;
+        max-width: none;
+        width: 100%;
+    }
+
+    .category-nav {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .nav-container {
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+        overflow-x: auto;
+        padding: 0 15px;
+    }
+
+    .category-btn {
+        flex-shrink: 0;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .category-tiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .drawer {
+        width: min(420px, 90%);
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 520px) {
+    .header-container {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .header-actions button {
+        padding: 7px;
+        font-size: 12px;
+    }
+
+    .header-actions button span {
+        font-size: 12px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        min-width: 0;
+        font-size: 14px;
+    }
+
+    .category-nav {
+        padding: 10px 0;
+    }
+
+    .nav-container {
+        gap: 8px;
+        padding: 0 12px;
+    }
+
+    .category-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .hero-ad {
+        margin: 15px 12px;
+        min-height: 190px;
+    }
+
+    .bazaarnest-ad {
+        min-height: 190px;
+        padding: 22px 16px;
+    }
+
+    .bazaarnest-ad h2 {
+        font-size: 23px;
+    }
+
+    .bazaarnest-ad p {
+        font-size: 13px;
+    }
+
+    .benefits-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 15px 12px;
+    }
+
+    .benefit {
+        padding: 12px 8px;
+        text-align: center;
+    }
+
+    .products-section,
+    .categories-section {
+        padding: 25px 12px;
+    }
+
+    .section-header {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .section-header h2 {
+        font-size: 20px;
+    }
+
+    .sort-select {
+        max-width: 130px;
+        font-size: 12px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .product-card {
+        min-width: 0;
+    }
+
+    .product-card img {
+        max-width: 100%;
+    }
+
+    .category-tiles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .small-ads {
+        grid-template-columns: 1fr;
+        padding: 15px 12px;
+    }
+
+    .bazaarnest-small {
+        min-height: 150px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        padding: 25px 15px;
+        gap: 20px;
+    }
+
+    .main-footer {
+        text-align: center;
+    }
+
+    .drawer {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+    .logo {
+        font-size: 20px;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    .header-actions button {
+        font-size: 11px;
+        padding: 6px 4px;
+    }
+
+    .product-grid {
+        gap: 8px;
+    }
+
+    .category-btn {
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+}
+
+/* Keep slider arrows off the hero text on phones */
+@media (max-width: 520px) {
+    .bazaarnest-hero-slider .bazaarnest-ad {
+        padding: 22px 50px 30px;
+    }
+}
